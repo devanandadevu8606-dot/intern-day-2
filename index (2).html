@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Day 2 Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>🚀 JavaScript Day 2 Project</h1>
+        <p>Functions • Arrays • Objects • Functional Methods</p>
+    </header>
+
+    <div class="cards">
+
+        <div class="card">
+            <h2>📊 Average Calculator</h2>
+            <button onclick="activity1()">Run Activity 1</button>
+        </div>
+
+        <div class="card">
+            <h2>🌡 Celsius → Fahrenheit</h2>
+            <button onclick="activity2()">Run Activity 2</button>
+        </div>
+
+        <div class="card">
+            <h2>🎯 Filter Students</h2>
+            <button onclick="activity3()">Run Activity 3</button>
+        </div>
+
+    </div>
+
+    <div class="grade-card">
+
+        <h2>🏆 Student Grade Analyzer</h2>
+
+        <input
+            type="text"
+            id="studentName"
+            placeholder="Enter Student Name">
+
+        <input
+            type="number"
+            id="studentScore"
+            placeholder="Enter Student Score">
+
+        <button onclick="analyzeGrade()">
+            Analyze Grade
+        </button>
+
+    </div>
+
+    <div class="output-box">
+        <h2>📄 Output</h2>
+        <pre id="output">
+Click a button to see results...
+        </pre>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
